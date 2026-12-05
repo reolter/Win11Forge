@@ -1,0 +1,512 @@
+[10:08:32] ========================================================================
+[10:08:32]   MRVIDH_STB ZERO-DEPENDENCY ROUTER UNLOCKER (PRO EDITION)
+[10:08:32] ========================================================================
+[10:08:32]   STB IP Address : 192.168.1.233
+[10:08:32]   PC Gateway IP  : 192.168.1.112
+[10:08:32]   TLS Certificate: D:\MRvidh_STB_AIO\tls\acs_chain.pem
+[10:08:32]   ADB Binary     : D:\MRvidh_STB_AIO\bin\adb.exe
+[10:08:32] ========================================================================
+[10:08:32] [✓] HTTP Netcheck & Captive Portal listening on 0.0.0.0:80
+[10:08:32] [✓] Mock ACS HTTPS listening on 0.0.0.0:8443 (Cert: acs_chain.pem)
+[10:08:32] [✓] Mock ACS HTTPS listening on 0.0.0.0:9443 (Cert: acs_chain.pem)
+[10:08:33] 
+========================================================================
+[10:08:33]   >>> LISTENER IS FULLY ACTIVE AND WAITING FOR STB! <<<
+[10:08:33]   ACTION REQUIRED:
+[10:08:33]   1. Please UNPLUG the 12V DC power plug from your Jio STB.
+[10:08:33]   2. Wait 5 seconds, then PLUG IT BACK IN.
+[10:08:33]   3. The listener will automatically intercept TR-069 & unlock ADB!
+[10:08:33] ========================================================================
+
+[10:08:49]   [*] Waiting for STB connection from 192.168.1.233... (16s elapsed)
+[10:09:05]   [*] Waiting for STB connection from 192.168.1.233... (32s elapsed)
+[10:09:21]   [*] Waiting for STB connection from 192.168.1.233... (48s elapsed)
+[10:09:37]   [*] Waiting for STB connection from 192.168.1.233... (64s elapsed)
+[10:09:53]   [*] Waiting for STB connection from 192.168.1.233... (80s elapsed)
+[10:10:09]   [*] Waiting for STB connection from 192.168.1.233... (96s elapsed)
+[10:10:25]   [*] Waiting for STB connection from 192.168.1.233... (112s elapsed)
+[10:10:41]   [*] Waiting for STB connection from 192.168.1.233... (128s elapsed)
+[10:10:57]   [*] Waiting for STB connection from 192.168.1.233... (144s elapsed)
+[10:11:13]   [*] Waiting for STB connection from 192.168.1.233... (160s elapsed)
+[10:11:29]   [*] Waiting for STB connection from 192.168.1.233... (176s elapsed)
+[10:11:45]   [*] Waiting for STB connection from 192.168.1.233... (192s elapsed)
+[10:12:01]   [*] Waiting for STB connection from 192.168.1.233... (208s elapsed)
+[10:12:17]   [*] Waiting for STB connection from 192.168.1.233... (224s elapsed)
+[10:12:33]   [*] Waiting for STB connection from 192.168.1.233... (240s elapsed)
+[10:12:49]   [*] Waiting for STB connection from 192.168.1.233... (256s elapsed)
+[10:13:05]   [*] Waiting for STB connection from 192.168.1.233... (272s elapsed)
+[10:13:21]   [*] Waiting for STB connection from 192.168.1.233... (288s elapsed)
+[10:13:37]   [*] Waiting for STB connection from 192.168.1.233... (304s elapsed)
+[10:13:53]   [*] Waiting for STB connection from 192.168.1.233... (320s elapsed)
+[10:14:09]   [*] Waiting for STB connection from 192.168.1.233... (336s elapsed)
+[10:14:25]   [*] Waiting for STB connection from 192.168.1.233... (352s elapsed)
+[10:14:31] TCP connection from 192.168.1.233:35088 on port :8443
+[10:14:31] [TLS OK] Handshake successful with 192.168.1.233:35088
+[10:14:31] 192.168.1.233:35088 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=2544, cookie=NONE)
+[10:14:31] 192.168.1.233:35088 <<< Sent 200 OK InformResponse (session=dfd1922c6ba8485b)
+[10:14:31] TCP connection from 192.168.1.233:35090 on port :8443
+[10:14:31] [TLS OK] Handshake successful with 192.168.1.233:35090
+[10:14:31] 192.168.1.233:35090 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=0, cookie=dfd1922c6ba8485b)
+[10:14:31] 192.168.1.233:35090 [CPE TURN] Empty POST received -> Sending next task...
+[10:14:31] 192.168.1.233:35090 <<< INJECTED RPC: Enable USBDebugging (Device.JioSTB) (id=103abc95e32584ac)
+[10:14:31] TCP connection from 192.168.1.233:35092 on port :8443
+[10:14:31] [TLS OK] Handshake successful with 192.168.1.233:35092
+[10:14:31] 192.168.1.233:35092 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=548, cookie=dfd1922c6ba8485b)
+[10:14:31] 
+========================================================================
+  🎉🎉🎉 SUCCESS: JIO STB ACCEPTED Enable USBDebugging (Device.JioSTB)! 🎉🎉🎉
+  Target: 192.168.1.233
+========================================================================
+
+[10:14:31] 192.168.1.233:35092 <<< 204 No Content (All tasks delivered)
+[10:14:33] [✓] SetParameterValues completed successfully in 360s!
+[10:14:33] [*] Waiting for ADB to stabilize on STB...
+[10:14:33] TCP connection from 192.168.1.233:35094 on port :8443
+[10:14:33] [TLS OK] Handshake successful with 192.168.1.233:35094
+[10:14:33] 192.168.1.233:35094 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=1976, cookie=NONE)
+[10:14:33] 192.168.1.233:35094 <<< Sent 200 OK InformResponse (session=80f36f53c19b490b)
+[10:14:33] TCP connection from 192.168.1.233:35096 on port :8443
+[10:14:33] [TLS OK] Handshake successful with 192.168.1.233:35096
+[10:14:33] 192.168.1.233:35096 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=0, cookie=80f36f53c19b490b)
+[10:14:33] 192.168.1.233:35096 [CPE TURN] Empty POST received -> Sending next task...
+[10:14:33] 192.168.1.233:35096 <<< INJECTED RPC: Enable USBDebugging (Device.JioSTB) (id=186c804d7bd69497)
+[10:14:33] TCP connection from 192.168.1.233:35098 on port :8443
+[10:14:34] [TLS OK] Handshake successful with 192.168.1.233:35098
+[10:14:34] 192.168.1.233:35098 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=548, cookie=80f36f53c19b490b)
+[10:14:34] 
+========================================================================
+  🎉🎉🎉 SUCCESS: JIO STB ACCEPTED Enable USBDebugging (Device.JioSTB)! 🎉🎉🎉
+  Target: 192.168.1.233
+========================================================================
+
+[10:14:34] 192.168.1.233:35098 <<< 204 No Content (All tasks delivered)
+[10:14:35]   Attempting ADB connect... (0s)
+[10:14:37] 
+========================================================================
+  🎉🎉🎉 ADB SUCCESSFULLY CONNECTED TO 192.168.1.233:5555! 🎉🎉🎉
+========================================================================
+[10:14:37] 
+========================================================================
+  STARTING AUTOMATED 1-CLICK POST-UNLOCK REPURPOSING ON 192.168.1.233:5555
+========================================================================
+[10:14:37] [1/5] Enabling Android developer settings and provisioning...
+[10:14:37] [2/5] Disabling FOTA background updaters & bloatware...
+[10:14:38] [3/5] Installing Projectivy TV Launcher...
+[10:14:38]   Projectivy install: 
+[10:14:38] [4/5] Installing Chromecast MediaShell...
+[10:14:38]   MediaShell install: 
+[10:14:38] [5/5] Installing MicBridge Voice Assistant...
+[10:14:38]   MicBridge install: 
+[10:14:38] [*] Disabling stock JioHome launcher and activating Projectivy...
+[10:14:38] 
+========================================================================
+  🎉🎉🎉 ALL-IN-ONE REPURPOSING COMPLETED SUCCESSFULLY! 🎉🎉🎉
+========================================================================
+[11:23:17] ========================================================================
+[11:23:17]   MRVIDH_STB ZERO-DEPENDENCY ROUTER UNLOCKER (PRO EDITION)
+[11:23:17] ========================================================================
+[11:23:17]   STB IP Address : 192.168.1.233
+[11:23:17]   PC Gateway IP  : 192.168.1.112
+[11:23:17]   TLS Certificate: D:\MRvidh_STB_AIO\tls\acs_chain.pem
+[11:23:17]   ADB Binary     : D:\MRvidh_STB_AIO\bin\adb.exe
+[11:23:17] ========================================================================
+[11:23:17] [✓] Mock ACS HTTPS listening on 0.0.0.0:9443 (Cert: acs_chain.pem)
+[11:23:17] [✓] Mock ACS HTTPS listening on 0.0.0.0:8443 (Cert: acs_chain.pem)
+[11:23:17] 
+========================================================================
+[11:23:17]   >>> LISTENER IS FULLY ACTIVE AND WAITING FOR STB! <<<
+[11:23:17]   ACTION REQUIRED:
+[11:23:17]   1. Please UNPLUG the 12V DC power plug from your Jio STB.
+[11:23:17]   2. Wait 5 seconds, then PLUG IT BACK IN.
+[11:23:17]   3. The listener will automatically intercept TR-069 & unlock ADB!
+[11:23:17] ========================================================================
+
+[11:23:33]   [*] Waiting for STB connection from 192.168.1.233... (16s elapsed)
+[11:23:49]   [*] Waiting for STB connection from 192.168.1.233... (32s elapsed)
+[11:24:05]   [*] Waiting for STB connection from 192.168.1.233... (48s elapsed)
+[11:24:21]   [*] Waiting for STB connection from 192.168.1.233... (64s elapsed)
+[11:24:37]   [*] Waiting for STB connection from 192.168.1.233... (80s elapsed)
+[11:24:53]   [*] Waiting for STB connection from 192.168.1.233... (96s elapsed)
+[11:25:09]   [*] Waiting for STB connection from 192.168.1.233... (112s elapsed)
+[11:25:25]   [*] Waiting for STB connection from 192.168.1.233... (128s elapsed)
+[11:25:41]   [*] Waiting for STB connection from 192.168.1.233... (144s elapsed)
+[11:25:57]   [*] Waiting for STB connection from 192.168.1.233... (160s elapsed)
+[11:26:13]   [*] Waiting for STB connection from 192.168.1.233... (176s elapsed)
+[11:26:29]   [*] Waiting for STB connection from 192.168.1.233... (192s elapsed)
+[11:26:45]   [*] Waiting for STB connection from 192.168.1.233... (208s elapsed)
+[11:27:01]   [*] Waiting for STB connection from 192.168.1.233... (224s elapsed)
+[11:27:17]   [*] Waiting for STB connection from 192.168.1.233... (240s elapsed)
+[11:27:33]   [*] Waiting for STB connection from 192.168.1.233... (256s elapsed)
+[11:27:49]   [*] Waiting for STB connection from 192.168.1.233... (272s elapsed)
+[11:28:05]   [*] Waiting for STB connection from 192.168.1.233... (288s elapsed)
+[11:28:21]   [*] Waiting for STB connection from 192.168.1.233... (304s elapsed)
+[11:28:37]   [*] Waiting for STB connection from 192.168.1.233... (320s elapsed)
+[11:28:53]   [*] Waiting for STB connection from 192.168.1.233... (336s elapsed)
+[11:29:09]   [*] Waiting for STB connection from 192.168.1.233... (352s elapsed)
+[11:29:25]   [*] Waiting for STB connection from 192.168.1.233... (368s elapsed)
+[11:29:41]   [*] Waiting for STB connection from 192.168.1.233... (384s elapsed)
+[11:29:57]   [*] Waiting for STB connection from 192.168.1.233... (400s elapsed)
+[11:30:13]   [*] Waiting for STB connection from 192.168.1.233... (416s elapsed)
+[11:30:29]   [*] Waiting for STB connection from 192.168.1.233... (432s elapsed)
+[11:30:45]   [*] Waiting for STB connection from 192.168.1.233... (448s elapsed)
+[11:31:01]   [*] Waiting for STB connection from 192.168.1.233... (464s elapsed)
+[11:31:17]   [*] Waiting for STB connection from 192.168.1.233... (480s elapsed)
+[11:31:33]   [*] Waiting for STB connection from 192.168.1.233... (496s elapsed)
+[11:31:49]   [*] Waiting for STB connection from 192.168.1.233... (512s elapsed)
+[11:32:05]   [*] Waiting for STB connection from 192.168.1.233... (528s elapsed)
+[11:32:21]   [*] Waiting for STB connection from 192.168.1.233... (544s elapsed)
+[11:32:37]   [*] Waiting for STB connection from 192.168.1.233... (560s elapsed)
+[11:32:53]   [*] Waiting for STB connection from 192.168.1.233... (576s elapsed)
+[11:33:09]   [*] Waiting for STB connection from 192.168.1.233... (592s elapsed)
+[11:33:25]   [*] Waiting for STB connection from 192.168.1.233... (608s elapsed)
+[11:33:27] TCP connection from 192.168.1.233:54436 on port :8443
+[11:33:27] [TLS OK] Handshake successful with 192.168.1.233:54436
+[11:33:27] 192.168.1.233:54436 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=1763, cookie=NONE)
+[11:33:27] 192.168.1.233:54436 <<< Sent 200 OK InformResponse (session=d261183a502b41f1)
+[11:33:27] TCP connection from 192.168.1.233:54438 on port :8443
+[11:33:27] [TLS OK] Handshake successful with 192.168.1.233:54438
+[11:33:27] 192.168.1.233:54438 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=0, cookie=d261183a502b41f1)
+[11:33:27] 192.168.1.233:54438 [CPE TURN] Empty POST received -> Sending next task...
+[11:33:27] 192.168.1.233:54438 <<< INJECTED RPC: Enable USBDebugging (Device.JioSTB) (id=16626c5d68f214f8)
+[11:33:27] TCP connection from 192.168.1.233:54440 on port :8443
+[11:33:27] [TLS OK] Handshake successful with 192.168.1.233:54440
+[11:33:27] 192.168.1.233:54440 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=548, cookie=d261183a502b41f1)
+[11:33:27] 
+========================================================================
+  🎉🎉🎉 SUCCESS: JIO STB ACCEPTED Enable USBDebugging (Device.JioSTB)! 🎉🎉🎉
+  Target: 192.168.1.233
+========================================================================
+
+[11:33:27] 192.168.1.233:54440 <<< INJECTED RPC: Set DebugValidityDate (Device.JioSTB) (id=18c0e364136f845a)
+[11:33:27] TCP connection from 192.168.1.233:54442 on port :8443
+[11:33:27] [TLS OK] Handshake successful with 192.168.1.233:54442
+[11:33:27] 192.168.1.233:54442 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=681, cookie=d261183a502b41f1)
+[11:33:27] 192.168.1.233:54442 [SOAP FAULT] Code=9007, Msg='Invalid parameter Value'
+[11:33:27] 192.168.1.233:54442 <<< INJECTED RPC: Enable USBDebugging (Device.JSTB) (id=181a698e2f608451)
+[11:33:27] TCP connection from 192.168.1.233:54444 on port :8443
+[11:33:27] [TLS OK] Handshake successful with 192.168.1.233:54444
+[11:33:27] 192.168.1.233:54444 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=680, cookie=d261183a502b41f1)
+[11:33:27] 192.168.1.233:54444 [SOAP FAULT] Code=9005, Msg='Invalid parameter name'
+[11:33:27] 192.168.1.233:54444 <<< INJECTED RPC: Set DebugValidityDate (Device.JSTB) (id=1ca7d2214e43c48e)
+[11:33:27] TCP connection from 192.168.1.233:54446 on port :8443
+[11:33:27] [✓] SetParameterValues completed successfully in 610s!
+[11:33:27] [*] Waiting for ADB to stabilize on STB...
+[11:33:27] [TLS OK] Handshake successful with 192.168.1.233:54446
+[11:33:27] 192.168.1.233:54446 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=680, cookie=d261183a502b41f1)
+[11:33:27] 192.168.1.233:54446 [SOAP FAULT] Code=9005, Msg='Invalid parameter name'
+[11:33:27] 192.168.1.233:54446 <<< INJECTED RPC: Enable FOTA Downgrade (id=1fe16a2e11a2c490)
+[11:33:27] TCP connection from 192.168.1.233:54448 on port :8443
+[11:33:27] [TLS OK] Handshake successful with 192.168.1.233:54448
+[11:33:27] 192.168.1.233:54448 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=548, cookie=d261183a502b41f1)
+[11:33:27] 
+========================================================================
+  🎉🎉🎉 SUCCESS: JIO STB ACCEPTED Enable FOTA Downgrade! 🎉🎉🎉
+  Target: 192.168.1.233
+========================================================================
+
+[11:33:27] 192.168.1.233:54448 <<< INJECTED RPC: Set FOTA Downgrade Validity (id=13cb86334289542f)
+[11:33:27] TCP connection from 192.168.1.233:54450 on port :8443
+[11:33:27] [TLS OK] Handshake successful with 192.168.1.233:54450
+[11:33:27] 192.168.1.233:54450 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=681, cookie=d261183a502b41f1)
+[11:33:27] 192.168.1.233:54450 [SOAP FAULT] Code=9007, Msg='Invalid parameter Value'
+[11:33:27] 192.168.1.233:54450 <<< 204 No Content (All tasks delivered)
+[11:33:29] TCP connection from 192.168.1.233:54452 on port :8443
+[11:33:29] [TLS OK] Handshake successful with 192.168.1.233:54452
+[11:33:29] 192.168.1.233:54452 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=1849, cookie=NONE)
+[11:33:29] 192.168.1.233:54452 <<< Sent 200 OK InformResponse (session=18d64377c1134e60)
+[11:33:29] TCP connection from 192.168.1.233:54454 on port :8443
+[11:33:29] [TLS OK] Handshake successful with 192.168.1.233:54454
+[11:33:29] 192.168.1.233:54454 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=0, cookie=18d64377c1134e60)
+[11:33:29] 192.168.1.233:54454 [CPE TURN] Empty POST received -> Sending next task...
+[11:33:29] 192.168.1.233:54454 <<< INJECTED RPC: Enable USBDebugging (Device.JioSTB) (id=182b94316cb7944f)
+[11:33:29] TCP connection from 192.168.1.233:54456 on port :8443
+[11:33:29] [TLS OK] Handshake successful with 192.168.1.233:54456
+[11:33:29] 192.168.1.233:54456 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=548, cookie=18d64377c1134e60)
+[11:33:29] 
+========================================================================
+  🎉🎉🎉 SUCCESS: JIO STB ACCEPTED Enable USBDebugging (Device.JioSTB)! 🎉🎉🎉
+  Target: 192.168.1.233
+========================================================================
+
+[11:33:29] 192.168.1.233:54456 <<< INJECTED RPC: Set DebugValidityDate (Device.JioSTB) (id=1e7435b34be8e452)
+[11:33:29] TCP connection from 192.168.1.233:54458 on port :8443
+[11:33:29] [TLS OK] Handshake successful with 192.168.1.233:54458
+[11:33:29] 192.168.1.233:54458 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=681, cookie=18d64377c1134e60)
+[11:33:29] 192.168.1.233:54458 [SOAP FAULT] Code=9007, Msg='Invalid parameter Value'
+[11:33:29] 192.168.1.233:54458 <<< INJECTED RPC: Enable USBDebugging (Device.JSTB) (id=17b1e9d6e7b1f416)
+[11:33:29] TCP connection from 192.168.1.233:54460 on port :8443
+[11:33:29] [TLS OK] Handshake successful with 192.168.1.233:54460
+[11:33:29] 192.168.1.233:54460 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=680, cookie=18d64377c1134e60)
+[11:33:29] 192.168.1.233:54460 [SOAP FAULT] Code=9005, Msg='Invalid parameter name'
+[11:33:29] 192.168.1.233:54460 <<< INJECTED RPC: Set DebugValidityDate (Device.JSTB) (id=16b8bfda6aa5443d)
+[11:33:29] TCP connection from 192.168.1.233:54462 on port :8443
+[11:33:29] [TLS OK] Handshake successful with 192.168.1.233:54462
+[11:33:29] 192.168.1.233:54462 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=680, cookie=18d64377c1134e60)
+[11:33:29] 192.168.1.233:54462 [SOAP FAULT] Code=9005, Msg='Invalid parameter name'
+[11:33:29] 192.168.1.233:54462 <<< INJECTED RPC: Enable FOTA Downgrade (id=15925428adc8f4fe)
+[11:33:29] TCP connection from 192.168.1.233:54464 on port :8443
+[11:33:29] [TLS OK] Handshake successful with 192.168.1.233:54464
+[11:33:29] 192.168.1.233:54464 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=548, cookie=18d64377c1134e60)
+[11:33:29] 
+========================================================================
+  🎉🎉🎉 SUCCESS: JIO STB ACCEPTED Enable FOTA Downgrade! 🎉🎉🎉
+  Target: 192.168.1.233
+========================================================================
+
+[11:33:29] 192.168.1.233:54464 <<< INJECTED RPC: Set FOTA Downgrade Validity (id=16351b066763d437)
+[11:33:29] TCP connection from 192.168.1.233:54466 on port :8443
+[11:33:29] [TLS OK] Handshake successful with 192.168.1.233:54466
+[11:33:29] 192.168.1.233:54466 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=681, cookie=18d64377c1134e60)
+[11:33:29] 192.168.1.233:54466 [SOAP FAULT] Code=9007, Msg='Invalid parameter Value'
+[11:33:29] 192.168.1.233:54466 <<< 204 No Content (All tasks delivered)
+[11:33:31]   Attempting ADB connect... (0s)
+[11:33:33] 
+========================================================================
+  🎉🎉🎉 ADB SUCCESSFULLY CONNECTED TO 192.168.1.233:5555! 🎉🎉🎉
+========================================================================
+[11:33:33] 
+========================================================================
+  STARTING AUTOMATED 1-CLICK POST-UNLOCK REPURPOSING ON 192.168.1.233:5555
+========================================================================
+[11:33:33] [1/5] Enabling Android developer settings and provisioning...
+[11:33:33] [2/5] Disabling FOTA background updaters & bloatware...
+[11:33:34] [3/5] Installing Projectivy TV Launcher...
+[11:33:34]   Projectivy install: 
+[11:33:34] [4/5] Installing Chromecast MediaShell...
+[11:33:34]   MediaShell install: 
+[11:33:34] [5/5] Installing MicBridge Voice Assistant...
+[11:33:34]   MicBridge install: 
+[11:33:34] [*] Disabling stock JioHome launcher and activating Projectivy...
+[11:33:34] 
+========================================================================
+  🎉🎉🎉 ALL-IN-ONE REPURPOSING COMPLETED SUCCESSFULLY! 🎉🎉🎉
+========================================================================
+[11:34:56] ========================================================================
+[11:34:56]   MRVIDH_STB ZERO-DEPENDENCY ROUTER UNLOCKER (PRO EDITION)
+[11:34:56] ========================================================================
+[11:34:56]   STB IP Address : 192.168.1.233
+[11:34:56]   PC Gateway IP  : 192.168.1.112
+[11:34:56]   TLS Certificate: D:\MRvidh_STB_AIO\tls\acs_chain.pem
+[11:34:56]   ADB Binary     : D:\MRvidh_STB_AIO\bin\adb.exe
+[11:34:56] ========================================================================
+[11:34:56] [✓] HTTP Netcheck & Captive Portal listening on 0.0.0.0:80
+[11:34:56] [✓] Mock ACS HTTPS listening on 0.0.0.0:9443 (Cert: acs_chain.pem)
+[11:34:56] [✓] Mock ACS HTTPS listening on 0.0.0.0:8443 (Cert: acs_chain.pem)
+[11:34:57] 
+[★] STB Port 5555 is ALREADY ACTIVE on 192.168.1.233! Proceeding directly to ADB authorization...
+[11:34:57] [✓] SetParameterValues completed successfully in 0s!
+[11:34:57] [*] Waiting for ADB to stabilize on STB...
+[11:35:01]   Attempting ADB connect... (0s)
+[11:35:03] 
+========================================================================
+  🎉🎉🎉 ADB SUCCESSFULLY CONNECTED TO 192.168.1.233:5555! 🎉🎉🎉
+========================================================================
+[11:35:03] 
+============================================================================
+[11:35:03] 👉 ACTION REQUIRED ON YOUR TV SCREEN:
+[11:35:03]    1. Look at your TV screen - the dialog is now active: 'Allow USB debugging?'.
+[11:35:03]    2. Using your Jio remote, check 'Always allow from this computer'.
+[11:35:03]    3. Select and press 'OK' / 'Allow'.
+[11:35:03]    (If screen is black or in screensaver, press HOME or BACK on the remote)
+[11:35:03] ============================================================================
+
+[11:35:29] TCP connection from 192.168.1.233:54468 on port :8443
+[11:35:29] [TLS OK] Handshake successful with 192.168.1.233:54468
+[11:35:29] 192.168.1.233:54468 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=1693, cookie=NONE)
+[11:35:29] 192.168.1.233:54468 <<< Sent 200 OK InformResponse (session=2960211b64e448e1)
+[11:35:29] TCP connection from 192.168.1.233:54470 on port :8443
+[11:35:29] [TLS OK] Handshake successful with 192.168.1.233:54470
+[11:35:29] 192.168.1.233:54470 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=0, cookie=2960211b64e448e1)
+[11:35:29] 192.168.1.233:54470 [CPE TURN] Empty POST received -> Sending next task...
+[11:35:29] 192.168.1.233:54470 <<< INJECTED RPC: Enable USBDebugging (Device.JioSTB) (id=1d9b52c586774460)
+[11:35:29] TCP connection from 192.168.1.233:54472 on port :8443
+[11:35:29] [TLS OK] Handshake successful with 192.168.1.233:54472
+[11:35:29] 192.168.1.233:54472 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=548, cookie=2960211b64e448e1)
+[11:35:29] 
+========================================================================
+  🎉🎉🎉 SUCCESS: JIO STB ACCEPTED Enable USBDebugging (Device.JioSTB)! 🎉🎉🎉
+  Target: 192.168.1.233
+========================================================================
+
+[11:35:29] 192.168.1.233:54472 <<< INJECTED RPC: Set DebugValidityDate (Device.JioSTB) (id=154af29d4e1a14bd)
+[11:35:29] TCP connection from 192.168.1.233:54474 on port :8443
+[11:35:29] [TLS OK] Handshake successful with 192.168.1.233:54474
+[11:35:29] 192.168.1.233:54474 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=681, cookie=2960211b64e448e1)
+[11:35:29] 192.168.1.233:54474 [SOAP FAULT] Code=9007, Msg='Invalid parameter Value'
+[11:35:29] 192.168.1.233:54474 <<< INJECTED RPC: Enable USBDebugging (Device.JSTB) (id=111b3ce8f1c184b6)
+[11:35:29] TCP connection from 192.168.1.233:54476 on port :8443
+[11:35:29] [TLS OK] Handshake successful with 192.168.1.233:54476
+[11:35:29] 192.168.1.233:54476 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=680, cookie=2960211b64e448e1)
+[11:35:29] 192.168.1.233:54476 [SOAP FAULT] Code=9005, Msg='Invalid parameter name'
+[11:35:29] 192.168.1.233:54476 <<< INJECTED RPC: Set DebugValidityDate (Device.JSTB) (id=110d36c5a207a478)
+[11:35:29] TCP connection from 192.168.1.233:54478 on port :8443
+[11:35:29] [TLS OK] Handshake successful with 192.168.1.233:54478
+[11:35:29] 192.168.1.233:54478 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=680, cookie=2960211b64e448e1)
+[11:35:29] 192.168.1.233:54478 [SOAP FAULT] Code=9005, Msg='Invalid parameter name'
+[11:35:29] 192.168.1.233:54478 <<< INJECTED RPC: Enable FOTA Downgrade (id=1fd1fda64384a4e4)
+[11:35:30] TCP connection from 192.168.1.233:54480 on port :8443
+[11:35:30] [TLS OK] Handshake successful with 192.168.1.233:54480
+[11:35:30] 192.168.1.233:54480 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=548, cookie=2960211b64e448e1)
+[11:35:30] 
+========================================================================
+  🎉🎉🎉 SUCCESS: JIO STB ACCEPTED Enable FOTA Downgrade! 🎉🎉🎉
+  Target: 192.168.1.233
+========================================================================
+
+[11:35:30] 192.168.1.233:54480 <<< INJECTED RPC: Set FOTA Downgrade Validity (id=11ad185c54ffb40a)
+[11:35:30] TCP connection from 192.168.1.233:54482 on port :8443
+[11:35:30] [TLS OK] Handshake successful with 192.168.1.233:54482
+[11:35:30] 192.168.1.233:54482 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=681, cookie=2960211b64e448e1)
+[11:35:30] 192.168.1.233:54482 [SOAP FAULT] Code=9007, Msg='Invalid parameter Value'
+[11:35:30] 192.168.1.233:54482 <<< 204 No Content (All tasks delivered)
+[11:40:00] TCP connection from 192.168.1.233:58058 on port :8443
+[11:40:00] [TLS OK] Handshake successful with 192.168.1.233:58058
+[11:40:00] 192.168.1.233:58058 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=1679, cookie=NONE)
+[11:40:00] 192.168.1.233:58058 <<< Sent 200 OK InformResponse (session=c6f45a401fe144ac)
+[11:40:00] TCP connection from 192.168.1.233:58060 on port :8443
+[11:40:00] [TLS OK] Handshake successful with 192.168.1.233:58060
+[11:40:00] 192.168.1.233:58060 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=0, cookie=c6f45a401fe144ac)
+[11:40:00] 192.168.1.233:58060 [CPE TURN] Empty POST received -> Sending next task...
+[11:40:00] 192.168.1.233:58060 <<< INJECTED RPC: Enable USBDebugging (Device.JioSTB) (id=1ec3980d55fc446d)
+[11:40:00] TCP connection from 192.168.1.233:58062 on port :8443
+[11:40:00] [TLS OK] Handshake successful with 192.168.1.233:58062
+[11:40:00] 192.168.1.233:58062 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=548, cookie=c6f45a401fe144ac)
+[11:40:00] 
+========================================================================
+  🎉🎉🎉 SUCCESS: JIO STB ACCEPTED Enable USBDebugging (Device.JioSTB)! 🎉🎉🎉
+  Target: 192.168.1.233
+========================================================================
+
+[11:40:00] 192.168.1.233:58062 <<< INJECTED RPC: Set DebugValidityDate (Device.JioSTB) (id=1647fa71a7eaf439)
+[11:40:00] TCP connection from 192.168.1.233:58064 on port :8443
+[11:40:00] [TLS OK] Handshake successful with 192.168.1.233:58064
+[11:40:00] 192.168.1.233:58064 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=681, cookie=c6f45a401fe144ac)
+[11:40:00] 192.168.1.233:58064 [SOAP FAULT] Code=9007, Msg='Invalid parameter Value'
+[11:40:00] 192.168.1.233:58064 <<< INJECTED RPC: Enable USBDebugging (Device.JSTB) (id=197bd4c06bd034cf)
+[11:40:00] TCP connection from 192.168.1.233:58066 on port :8443
+[11:40:00] [TLS OK] Handshake successful with 192.168.1.233:58066
+[11:40:00] 192.168.1.233:58066 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=680, cookie=c6f45a401fe144ac)
+[11:40:00] 192.168.1.233:58066 [SOAP FAULT] Code=9005, Msg='Invalid parameter name'
+[11:40:00] 192.168.1.233:58066 <<< INJECTED RPC: Set DebugValidityDate (Device.JSTB) (id=1db866bd8e1fb42d)
+[11:40:00] TCP connection from 192.168.1.233:58068 on port :8443
+[11:40:00] [TLS OK] Handshake successful with 192.168.1.233:58068
+[11:40:00] 192.168.1.233:58068 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=680, cookie=c6f45a401fe144ac)
+[11:40:00] 192.168.1.233:58068 [SOAP FAULT] Code=9005, Msg='Invalid parameter name'
+[11:40:00] 192.168.1.233:58068 <<< INJECTED RPC: Enable FOTA Downgrade (id=1f8751f73d192402)
+[11:40:00] TCP connection from 192.168.1.233:58070 on port :8443
+[11:40:00] [TLS OK] Handshake successful with 192.168.1.233:58070
+[11:40:00] 192.168.1.233:58070 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=548, cookie=c6f45a401fe144ac)
+[11:40:00] 
+========================================================================
+  🎉🎉🎉 SUCCESS: JIO STB ACCEPTED Enable FOTA Downgrade! 🎉🎉🎉
+  Target: 192.168.1.233
+========================================================================
+
+[11:40:00] 192.168.1.233:58070 <<< INJECTED RPC: Set FOTA Downgrade Validity (id=1b47d52e29046408)
+[11:40:00] TCP connection from 192.168.1.233:58072 on port :8443
+[11:40:00] [TLS OK] Handshake successful with 192.168.1.233:58072
+[11:40:00] 192.168.1.233:58072 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=681, cookie=c6f45a401fe144ac)
+[11:40:00] 192.168.1.233:58072 [SOAP FAULT] Code=9007, Msg='Invalid parameter Value'
+[11:40:00] 192.168.1.233:58072 <<< 204 No Content (All tasks delivered)
+[11:40:04] 
+[!] Authorization timed out.
+[11:40:04] [!] Device was not authorized. Cannot proceed with debloat/install.
+[11:41:05] ========================================================================
+[11:41:05]   MRVIDH_STB ZERO-DEPENDENCY ROUTER UNLOCKER (PRO EDITION)
+[11:41:05] ========================================================================
+[11:41:05]   STB IP Address : 192.168.1.233
+[11:41:05]   PC Gateway IP  : 192.168.1.112
+[11:41:05]   TLS Certificate: D:\MRvidh_STB_AIO\tls\acs_chain.pem
+[11:41:05]   ADB Binary     : D:\MRvidh_STB_AIO\bin\adb.exe
+[11:41:05] ========================================================================
+[11:41:05] [✓] Mock ACS HTTPS listening on 0.0.0.0:9443 (Cert: acs_chain.pem)
+[11:41:05] [✓] HTTP Netcheck & Captive Portal listening on 0.0.0.0:80
+n.pem)
+[11:41:07] 
+========================================================================
+[11:41:07]   >>> LISTENER IS FULLY ACTIVE AND WAITING FOR STB! <<<
+[11:41:07]   ACTION REQUIRED:
+[11:41:07]   1. Please UNPLUG the 12V DC power plug from your Jio STB.
+[11:41:07]   2. Wait 5 seconds, then PLUG IT BACK IN.
+[11:41:07]   3. The listener will automatically intercept TR-069 & unlock ADB!
+[11:41:07] ========================================================================
+
+[11:41:23]   [*] Waiting for STB connection from 192.168.1.233... (16s elapsed)
+[11:41:39]   [*] Waiting for STB connection from 192.168.1.233... (32s elapsed)
+[11:41:55]   [*] Waiting for STB connection from 192.168.1.233... (48s elapsed)
+[11:42:11]   [*] Waiting for STB connection from 192.168.1.233... (64s elapsed)
+[11:42:27]   [*] Waiting for STB connection from 192.168.1.233... (80s elapsed)
+[11:42:43]   [*] Waiting for STB connection from 192.168.1.233... (96s elapsed)
+[11:42:59]   [*] Waiting for STB connection from 192.168.1.233... (112s elapsed)
+[11:43:15]   [*] Waiting for STB connection from 192.168.1.233... (128s elapsed)
+[11:43:31]   [*] Waiting for STB connection from 192.168.1.233... (144s elapsed)
+[11:43:47]   [*] Waiting for STB connection from 192.168.1.233... (160s elapsed)
+[11:44:03]   [*] Waiting for STB connection from 192.168.1.233... (176s elapsed)
+[11:44:13] TCP connection from 192.168.1.233:46880 on port :8443
+[11:44:13] [TLS OK] Handshake successful with 192.168.1.233:46880
+[11:44:13] 192.168.1.233:46880 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=1679, cookie=NONE)
+[11:44:13] 192.168.1.233:46880 <<< Sent 200 OK InformResponse (session=19e9b28ccd2846d6)
+[11:44:13] TCP connection from 192.168.1.233:46882 on port :8443
+[11:44:13] [TLS OK] Handshake successful with 192.168.1.233:46882
+[11:44:13] 192.168.1.233:46882 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=0, cookie=19e9b28ccd2846d6)
+[11:44:13] 192.168.1.233:46882 [CPE TURN] Empty POST received -> Sending next task...
+[11:44:13] 192.168.1.233:46882 <<< INJECTED RPC: Enable USBDebugging (Device.JioSTB) (id=1a62b8112fa664a5)
+[11:44:13] TCP connection from 192.168.1.233:46884 on port :8443
+[11:44:13] [TLS OK] Handshake successful with 192.168.1.233:46884
+[11:44:13] 192.168.1.233:46884 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=548, cookie=19e9b28ccd2846d6)
+[11:44:13] 
+========================================================================
+  🎉🎉🎉 SUCCESS: JIO STB ACCEPTED Enable USBDebugging (Device.JioSTB)! 🎉🎉🎉
+  Target: 192.168.1.233
+========================================================================
+
+[11:44:13] 192.168.1.233:46884 <<< INJECTED RPC: Set DebugValidityDate (Device.JioSTB) (id=11270e95cf6e24b2)
+[11:44:14] TCP connection from 192.168.1.233:46886 on port :8443
+[11:44:14] [TLS OK] Handshake successful with 192.168.1.233:46886
+[11:44:14] 192.168.1.233:46886 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=681, cookie=19e9b28ccd2846d6)
+[11:44:14] 192.168.1.233:46886 [SOAP FAULT] Code=9007, Msg='Invalid parameter Value'
+[11:44:14] 192.168.1.233:46886 <<< INJECTED RPC: Enable USBDebugging (Device.JSTB) (id=1084e019de014493)
+[11:44:14] TCP connection from 192.168.1.233:46888 on port :8443
+[11:44:14] [TLS OK] Handshake successful with 192.168.1.233:46888
+[11:44:14] 192.168.1.233:46888 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=680, cookie=19e9b28ccd2846d6)
+[11:44:14] 192.168.1.233:46888 [SOAP FAULT] Code=9005, Msg='Invalid parameter name'
+[11:44:14] 192.168.1.233:46888 <<< INJECTED RPC: Set DebugValidityDate (Device.JSTB) (id=1c686d5d0ec1e4e5)
+[11:44:14] TCP connection from 192.168.1.233:46890 on port :8443
+[11:44:14] [TLS OK] Handshake successful with 192.168.1.233:46890
+[11:44:14] 192.168.1.233:46890 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=680, cookie=19e9b28ccd2846d6)
+[11:44:14] 192.168.1.233:46890 [SOAP FAULT] Code=9005, Msg='Invalid parameter name'
+[11:44:14] 192.168.1.233:46890 <<< INJECTED RPC: Enable FOTA Downgrade (id=1bbeccb0c633143e)
+[11:44:14] TCP connection from 192.168.1.233:46892 on port :8443
+[11:44:14] [TLS OK] Handshake successful with 192.168.1.233:46892
+[11:44:14] 192.168.1.233:46892 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=548, cookie=19e9b28ccd2846d6)
+[11:44:14] 
+========================================================================
+  🎉🎉🎉 SUCCESS: JIO STB ACCEPTED Enable FOTA Downgrade! 🎉🎉🎉
+  Target: 192.168.1.233
+========================================================================
+
+[11:44:14] 192.168.1.233:46892 <<< INJECTED RPC: Set FOTA Downgrade Validity (id=12564fc6b1d30421)
+[11:44:14] TCP connection from 192.168.1.233:46894 on port :8443
+[11:44:14] [TLS OK] Handshake successful with 192.168.1.233:46894
+[11:44:14] 192.168.1.233:46894 >>> POST /ftacs-digest/ACS HTTP/1.1 (clen=681, cookie=19e9b28ccd2846d6)
+[11:44:14] 192.168.1.233:46894 [SOAP FAULT] Code=9007, Msg='Invalid parameter Value'
+[11:44:14] 192.168.1.233:46894 <<< 204 No Content (All tasks delivered)
+[11:44:15] [✓] SetParameterValues completed successfully in 188s!
+[11:44:15] [*] Waiting for ADB to stabilize on STB...
+[11:44:17]   Attempting ADB connect... (0s)
+[11:44:19] 
+========================================================================
+  🎉🎉🎉 ADB SUCCESSFULLY CONNECTED TO 192.168.1.233:5555! 🎉🎉🎉
+========================================================================
+[11:44:19] 
+============================================================================
+[11:44:19] 👉 ACTION REQUIRED ON YOUR TV SCREEN:
+[11:44:19]    1. Look at your TV screen - the dialog is now active: 'Allow USB debugging?'.
+[11:44:19]    2. Using your Jio remote, check 'Always allow from this computer'.
+[11:44:19]    3. Select and press 'OK' / 'Allow'.
+[11:44:19]    (If screen is black or in screensaver, press HOME or BACK on the remote)
+[11:44:19] ============================================================================
+
+[11:59:34] 
+[!] Authorization timed out.
+[11:59:34] [!] Device was not authorized. Cannot proceed with debloat/install.
